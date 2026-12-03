@@ -1,0 +1,23 @@
+# Android / Gradle (для всіх папок lab1..lab6)
+.gradle/
+.kotlin/
+**/.kotlin/
+build/
+**/build/
+local.properties
+**/local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
